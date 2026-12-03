@@ -1,0 +1,16 @@
+#include <iostream>
+#include <cmath>
+using namespace std;
+
+int main() {
+    double a = 3.0;
+    double b = 4.0;
+    double angle = 30.0;
+
+    double radians = angle * acos(-1.0) / 180.0;
+    double area = a * b * sin(radians) / 2;
+
+    cout << "3. Ploshcha trikutnika: " << area << endl;
+
+    return 0;
+}
