@@ -1,0 +1,17 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    double a = 3.0, b = 4.0;
+
+    double numerator = (a - b) * (a - b) * (a - b)
+                     - (a * a * a - 3 * a * a * b);
+
+    double denominator = b * b * b - 3 * a * b * b;
+
+    double result = numerator / denominator;
+
+    cout << "1. Rezultat: " << result << endl;
+
+    return 0;
+}
