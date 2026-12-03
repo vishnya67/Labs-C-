@@ -1,0 +1,12 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int m = 5, n = 5;
+
+    int result = --m - ++n;
+
+    cout << "2. Rezultat: " << result << endl;
+
+    return 0;
+}
