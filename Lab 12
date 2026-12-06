@@ -1,0 +1,21 @@
+#include <iostream>
+#include <algorithm>
+#include <vector>
+
+int main() {
+    std::vector<long long> nums(4);
+    for (int i = 0; i < 4; ++i) {
+        std::cin >> nums[i];
+    }
+
+    std::sort(nums.begin(), nums.end());
+
+    long long product_min_max = nums[0] * nums[3];
+    long long sum_two_largest = nums[2] + nums[3];
+    long long square_of_sum = sum_two_largest * sum_two_largest;
+
+    std::cout << product_min_max << "\n";
+    std::cout << square_of_sum << "\n";
+
+    return 0;
+}
